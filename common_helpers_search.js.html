@@ -1,0 +1,1428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>common/helpers/search.js - Documentation</title>
+
+    <script src="scripts/prettify/prettify.js"></script>
+    <script src="scripts/prettify/lang-css.js"></script>
+    <!--[if lt IE 9]>
+      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+    <link type="text/css" rel="stylesheet" href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css">
+    <link type="text/css" rel="stylesheet" href="styles/prettify-tomorrow.css">
+    <link type="text/css" rel="stylesheet" href="styles/jsdoc-default.css">
+</head>
+<body>
+
+<input type="checkbox" id="nav-trigger" class="nav-trigger" />
+<label for="nav-trigger" class="navicon-button x">
+  <div class="navicon"></div>
+</label>
+
+<label for="nav-trigger" class="overlay"></label>
+
+<nav>
+    <li class="nav-link nav-home-link"><a href="index.html">Home</a></li><li class="nav-heading">Modules</li><li class="nav-heading"><span class="nav-item-type type-module">M</span><span class="nav-item-name"><a href="module-Achievement.html">Achievement</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#._awardAchievement">_awardAchievement</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#._awardUnlock">_awardUnlock</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_awardTitle">_awardTitle</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_processHotOffThePress">_processHotOffThePress</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_processMarathoner">_processMarathoner</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_processPageVisit">_processPageVisit</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_processSprinter">_processSprinter</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~_testTiers">_testTiers</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~awardUnlock">awardUnlock</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~getEditionDateDifference">getEditionDateDifference</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="module-Achievement.html#~testTiers">testTiers</a></span></li><li class="nav-heading"><a href="global.html">Globals</a></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_createAdminLog">_createAdminLog</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getAllEntities">_getAllEntities</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getAssociatedEntityRevisions">_getAssociatedEntityRevisions</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getAvailableWikipediaArticles">_getAvailableWikipediaArticles</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getIdByField">_getIdByField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getLast30DaysEntities">_getLast30DaysEntities</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getOrderedCollectionsForEditorPage">_getOrderedCollectionsForEditorPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getOrderedPublicCollections">_getOrderedPublicCollections</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_getOrderedRevisions">_getOrderedRevisions</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_loadWorkTableAuthors">_loadWorkTableAuthors</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_parseLanguages">_parseLanguages</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_relationshipTypeCreateOrEditHandler">_relationshipTypeCreateOrEditHandler</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_searchOption">_searchOption</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#_selectWikipediaPage">_selectWikipediaPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AboutPage">AboutPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AchievementComponent">AchievementComponent</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addAliasRow">addAliasRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addAuthor">addAuthor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addAuthorCreditRow">addAuthorCreditRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addAuthorsDataToWorks">addAuthorsDataToWorks</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addBulkSeriesItems">addBulkSeriesItems</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addEditionGroup">addEditionGroup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addIdentifierRow">addIdentifierRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addInitialRelationship">addInitialRelationship</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#additionalAuthorProps">additionalAuthorProps</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#additionalEditionProps">additionalEditionProps</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#additionalPublisherProps">additionalPublisherProps</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#additionalSeriesProps">additionalSeriesProps</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addLanguage">addLanguage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addOtherISBN">addOtherISBN</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addPublisher">addPublisher</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addSeries">addSeries</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addSeriesItem">addSeriesItem</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#addWork">addWork</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#AdminPanelSearchResults">AdminPanelSearchResults</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AliasButton">AliasButton</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AliasEditor">AliasEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AliasEditorMerge">AliasEditorMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AliasRow">AliasRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AliasRowMerge">AliasRowMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AnnotationSection">AnnotationSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#areaToOption">areaToOption</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#assignIfNotSet">assignIfNotSet</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#attachAttribToRelForDisplay">attachAttribToRelForDisplay</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#attachAttributes">attachAttributes</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AuthorCreditEditor">AuthorCreditEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AuthorCreditRow">AuthorCreditRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AuthorSection">AuthorSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#AuthorSectionMerge">AuthorSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ButtonBar">ButtonBar</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#cacheMaxAge">cacheMaxAge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#calIsbn10Chk">calIsbn10Chk</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#calIsbn13Chk">calIsbn13Chk</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#CallToAction">CallToAction</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#checkIfNameExists">checkIfNameExists</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#checkPrivilege">checkPrivilege</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#cleanupOnExit">cleanupOnExit</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#clearAuthor">clearAuthor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#clearAuthorCredit">clearAuthorCredit</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#clearEditionGroups">clearEditionGroups</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#clearPublisher">clearPublisher</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#clearPublishers">clearPublishers</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#closeEntityModal">closeEntityModal</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#collapseWhiteSpaces">collapseWhiteSpaces</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#collectionCreateOrEditHandler">collectionCreateOrEditHandler</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#constructAdminLogStatement">constructAdminLogStatement</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ContributePage">ContributePage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#createEntitiesHandler">createEntitiesHandler</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#createEntityPageTitle">createEntityPageTitle</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#dateObjectToISOString">dateObjectToISOString</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateAliasName">debouncedUpdateAliasName</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateAliasSortName">debouncedUpdateAliasSortName</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateBeginDate">debouncedUpdateBeginDate</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateDepth">debouncedUpdateDepth</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateDisambiguationField">debouncedUpdateDisambiguationField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateEndDate">debouncedUpdateEndDate</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateHeight">debouncedUpdateHeight</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateIdentifierValue">debouncedUpdateIdentifierValue</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateISBNValue">debouncedUpdateISBNValue</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateNameField">debouncedUpdateNameField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdatePages">debouncedUpdatePages</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateReleaseDate">debouncedUpdateReleaseDate</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateSortNameField">debouncedUpdateSortNameField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateWeight">debouncedUpdateWeight</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debouncedUpdateWidth">debouncedUpdateWidth</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debounceUpdateAnnotation">debounceUpdateAnnotation</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#debounceUpdateRevisionNote">debounceUpdateRevisionNote</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#DevelopPage">DevelopPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#disablePhysical">disablePhysical</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#DisambiguationField">DisambiguationField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#dispatch">dispatch</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#DragAndDrop">DragAndDrop</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#DragAndDropImage">DragAndDropImage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#dumpEdition">dumpEdition</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#duplicateWork">duplicateWork</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EditionGroupSection">EditionGroupSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EditionGroupSectionMerge">EditionGroupSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EditionSection">EditionSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EditionSectionMerge">EditionSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#EditorAchievementTab">EditorAchievementTab</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#editSeriesItem">editSeriesItem</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#enablePhysical">enablePhysical</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#ended">ended</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EntityCountTable">EntityCountTable</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EntityEditor">EntityEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#entityEditorMarkup">entityEditorMarkup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#EntityMerge">EntityMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#entityMergeMarkup">entityMergeMarkup</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#EntityRevisions">EntityRevisions</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#entityToOption">entityToOption</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ErrorPage">ErrorPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#FAQPage">FAQPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#filterOutRelationshipTypeById">filterOutRelationshipTypeById</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#firstIndexOfUnbalancedParanthesis">firstIndexOfUnbalancedParanthesis</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#formatYearForDisplay">formatYearForDisplay</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#generateEntityMergeProps">generateEntityMergeProps</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#generateEntityProps">generateEntityProps</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#generateUnifiedProps">generateUnifiedProps</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getAcceptedLanguageCodes">getAcceptedLanguageCodes</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getAdditionalRelations">getAdditionalRelations</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getAllEntities">getAllEntities</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getAssociatedEntityRevisions">getAssociatedEntityRevisions</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getAttributeName">getAttributeName</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getAuthorEntityMergeSection">getAuthorEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getAvailableWikipediaArticles">getAvailableWikipediaArticles</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getCurrentFiber">getCurrentFiber</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getDefaultAliasIndex">getDefaultAliasIndex</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getEditionEntityMergeSection">getEditionEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getEditionGroupEntityMergeSection">getEditionGroupEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntityByBBID">getEntityByBBID</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntityLink">getEntityLink</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntityModelByType">getEntityModelByType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntityModels">getEntityModels</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntitySectionByType">getEntitySectionByType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getEntityTable">getEntityTable</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getIdByField">getIdByField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getIdByLabel">getIdByLabel</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getInitAttribute">getInitAttribute</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getNextEnabledAndResultsArray">getNextEnabledAndResultsArray</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getOpenLibraryCoverUrl">getOpenLibraryCoverUrl</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getOrderedCollectionsForEditorPage">getOrderedCollectionsForEditorPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getPrivilegeBitsArray">getPrivilegeBitsArray</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getPrivilegeShieldIcon">getPrivilegeShieldIcon</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getProgress">getProgress</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getPublisherEntityMergeSection">getPublisherEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getRelationshipSourceByTypeId">getRelationshipSourceByTypeId</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getRelationshipTargetBBIDByTypeId">getRelationshipTargetBBIDByTypeId</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getRelationshipTargetByTypeId">getRelationshipTargetByTypeId</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getSeriesEntityMergeSection">getSeriesEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getTodayDate">getTodayDate</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getUfValidator">getUfValidator</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#getWikipediaExtractForWikidata">getWikipediaExtractForWikidata</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#getWorkEntityMergeSection">getWorkEntityMergeSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#HelpPage">HelpPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#hideAliasEditor">hideAliasEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#hideAuthorCreditEditor">hideAuthorCreditEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#hideIdentifierEditor">hideIdentifierEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#IdentifierButton">IdentifierButton</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#IdentifierEditor">IdentifierEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#IdentifierRow">IdentifierRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#incrementEditorEditCountById">incrementEditorEditCountById</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#indexAutoCreatedEditionGroup">indexAutoCreatedEditionGroup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#init">init</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#injectDefaultAliasName">injectDefaultAliasName</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isArea">isArea</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isbn10To13">isbn10To13</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isbn13To10">isbn13To10</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isCoverTabEmpty">isCoverTabEmpty</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isDetailTabEmpty">isDetailTabEmpty</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isNullDate">isNullDate</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ISODateStringToObject">ISODateStringToObject</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#isValidBBID">isValidBBID</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#LanguageField">LanguageField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#LicensingPage">LicensingPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#loadEdition">loadEdition</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#LoadingSpinner">LoadingSpinner</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#makeEntityCreateOrEditHandler">makeEntityCreateOrEditHandler</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#makePromiseFromObject">makePromiseFromObject</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#MergeField">MergeField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#NameField">NameField</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#NameSection">NameSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#NameSectionMerge">NameSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#NumericField">NumericField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#openEntityModal">openEntityModal</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#parseAcceptLanguage">parseAcceptLanguage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#parseLanguages">parseLanguages</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#PrivacyPage">PrivacyPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#PublisherSection">PublisherSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#PublisherSectionMerge">PublisherSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#recursivelyGetMergedEntitiesBBIDs">recursivelyGetMergedEntitiesBBIDs</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#RegistrationAuth">RegistrationAuth</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#relationshipTypeCreateOrEditHandler">relationshipTypeCreateOrEditHandler</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeAliasRow">removeAliasRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeAllSeriesItems">removeAllSeriesItems</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeAuthorCreditRow">removeAuthorCreditRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeEmptyAliases">removeEmptyAliases</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeEmptyCreditRows">removeEmptyCreditRows</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeEmptyIdentifiers">removeEmptyIdentifiers</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeIdentifierRow">removeIdentifierRow</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeSeries">removeSeries</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeSeriesItem">removeSeriesItem</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#removeWork">removeWork</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#renderRelationship">renderRelationship</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#resetAuthorCredit">resetAuthorCredit</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#router">router</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#sanitize">sanitize</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#searchName">searchName</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#SearchResults">SearchResults</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#sendEmail">sendEmail</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#SeriesListItem">SeriesListItem</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#SeriesSection">SeriesSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#SeriesSectionMerge">SeriesSectionMerge</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#setAttribute">setAttribute</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#setSubmitError">setSubmitError</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#setSubmitted">setSubmitted</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#setupSessions">setupSessions</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#showAliasEditor">showAliasEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#showAuthorCreditEditor">showAuthorCreditEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#showIdentifierEditor">showIdentifierEditor</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#SortNameField">SortNameField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#sortRelationshipOrdinal">sortRelationshipOrdinal</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#sortSeriesItems">sortSeriesItems</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#StatisticsPage">StatisticsPage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#StrategyMock">StrategyMock</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#stringToHTMLWithLinks">stringToHTMLWithLinks</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#stripDot">stripDot</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#SubmissionSection">SubmissionSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#submitSingleEntity">submitSingleEntity</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#template">template</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#toggleAuthorCredit">toggleAuthorCredit</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#toggleCheck">toggleCheck</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#toggleShowEditionGroup">toggleShowEditionGroup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#TopEditorsTable">TopEditorsTable</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#transformISODateForDisplay">transformISODateForDisplay</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#transformISODateForSelect">transformISODateForSelect</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#transformNewForm">transformNewForm</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#translateDetailedMessage">translateDetailedMessage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#unflatten">unflatten</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#unifiedFormMarkup">unifiedFormMarkup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateAliasLanguage">updateAliasLanguage</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateAliasPrimary">updateAliasPrimary</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateArea">updateArea</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateAuthorCredit">updateAuthorCredit</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateAutoISBN">updateAutoISBN</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateBeginArea">updateBeginArea</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateCreditAuthorValue">updateCreditAuthorValue</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateCreditDisplayValue">updateCreditDisplayValue</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateCreditJoinPhraseValue">updateCreditJoinPhraseValue</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateEditionGroup">updateEditionGroup</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateEndArea">updateEndArea</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateEnded">updateEnded</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateFormat">updateFormat</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateGender">updateGender</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateIdentifierType">updateIdentifierType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateISBNType">updateISBNType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateLanguageField">updateLanguageField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateLanguages">updateLanguages</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateNameField">updateNameField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateOrderType">updateOrderType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updatePublisher">updatePublisher</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateSeriesType">updateSeriesType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateSortNameField">updateSortNameField</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateStatus">updateStatus</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateType">updateType</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#updateWork">updateWork</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#validateCoverTab">validateCoverTab</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#validateDetailTab">validateDetailTab</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#validateISBN">validateISBN</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#validateUnifiedForm">validateUnifiedForm</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ValidationLabel">ValidationLabel</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#ValueField">ValueField</a></span></li><li class="nav-item"><span class="nav-item-type type-member">M</span><span class="nav-item-name"><a href="global.html#wikidataIdentifierTypeIds">wikidataIdentifierTypeIds</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#WorkSection">WorkSection</a></span></li><li class="nav-item"><span class="nav-item-type type-function">F</span><span class="nav-item-name"><a href="global.html#WorkSectionMerge">WorkSectionMerge</a></span></li>
+</nav>
+
+<div id="main">
+    
+    <h1 class="page-title">common/helpers/search.js</h1>
+    
+
+    
+
+
+
+    
+    <section>
+        <article>
+            <pre class="prettyprint source linenums"><code>"use strict";
+
+require("core-js/modules/es.symbol.js");
+require("core-js/modules/es.symbol.description.js");
+require("core-js/modules/es.symbol.iterator.js");
+require("core-js/modules/es.array.from.js");
+require("core-js/modules/es.array.slice.js");
+require("core-js/modules/es.object.get-own-property-descriptor.js");
+require("core-js/modules/es.object.get-own-property-descriptors.js");
+require("core-js/modules/es.object.keys.js");
+require("core-js/modules/es.weak-map.js");
+var _interopRequireDefault = require("@babel/runtime/helpers/interopRequireDefault");
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports._bulkIndexEntities = _bulkIndexEntities;
+exports.autocomplete = autocomplete;
+exports.checkIfExists = checkIfExists;
+exports.deleteEntity = deleteEntity;
+exports.generateIndex = generateIndex;
+exports.getClient = getClient;
+exports.getDocumentToIndex = getDocumentToIndex;
+exports.indexEntity = indexEntity;
+exports.init = init;
+exports.refreshIndex = refreshIndex;
+exports.searchByName = searchByName;
+var _regenerator = _interopRequireDefault(require("@babel/runtime/regenerator"));
+require("core-js/modules/es.array.concat.js");
+require("core-js/modules/es.array.filter.js");
+require("core-js/modules/es.array.find.js");
+require("core-js/modules/es.array.flat.js");
+require("core-js/modules/es.array.includes.js");
+require("core-js/modules/es.array.iterator.js");
+require("core-js/modules/es.array.join.js");
+require("core-js/modules/es.array.map.js");
+require("core-js/modules/es.array.reduce.js");
+require("core-js/modules/es.array.unscopables.flat.js");
+require("core-js/modules/es.date.to-json.js");
+require("core-js/modules/es.function.name.js");
+require("core-js/modules/es.object.to-string.js");
+require("core-js/modules/es.promise.js");
+require("core-js/modules/es.regexp.exec.js");
+require("core-js/modules/es.regexp.to-string.js");
+require("core-js/modules/es.string.includes.js");
+require("core-js/modules/es.string.iterator.js");
+require("core-js/modules/es.string.replace.js");
+require("core-js/modules/es.string.search.js");
+require("core-js/modules/web.dom-collections.for-each.js");
+require("core-js/modules/web.dom-collections.iterator.js");
+var _defineProperty2 = _interopRequireDefault(require("@babel/runtime/helpers/defineProperty"));
+var _asyncToGenerator2 = _interopRequireDefault(require("@babel/runtime/helpers/asyncToGenerator"));
+var _upperFirst2 = _interopRequireDefault(require("lodash/upperFirst"));
+var _snakeCase2 = _interopRequireDefault(require("lodash/snakeCase"));
+var _isString2 = _interopRequireDefault(require("lodash/isString"));
+var _camelCase2 = _interopRequireDefault(require("lodash/camelCase"));
+var commonUtils = _interopRequireWildcard(require("./utils"));
+var _elasticsearch = _interopRequireDefault(require("@elastic/elasticsearch"));
+var _httpStatus = _interopRequireDefault(require("http-status"));
+var _log = _interopRequireDefault(require("log"));
+var cache;
+function _interopRequireWildcard(e, t) { if (!t &amp;&amp; e &amp;&amp; e.__esModule) return e; var r, c, a = Object.defineProperty, n = { __proto__: null, default: e }; if (Object(e) !== e) return n; if (cache || "function" != typeof WeakMap || (cache = new WeakMap()), cache) { if (cache.has(e)) return cache.get(e); cache.set(e, n); } for (c in e) "default" !== c &amp;&amp; {}.hasOwnProperty.call(e, c) &amp;&amp; ((r = a &amp;&amp; Object.getOwnPropertyDescriptor(e, c)) &amp;&amp; (r.get || r.set) ? a(n, c, r) : n[c] = e[c]); return n; }
+function _createForOfIteratorHelper(r, e) { var t = "undefined" != typeof Symbol &amp;&amp; r[Symbol.iterator] || r["@@iterator"]; if (!t) { if (Array.isArray(r) || (t = _unsupportedIterableToArray(r)) || e &amp;&amp; r &amp;&amp; "number" == typeof r.length) { t &amp;&amp; (r = t); var _n = 0, F = function F() {}; return { s: F, n: function n() { return _n >= r.length ? { done: !0 } : { done: !1, value: r[_n++] }; }, e: function e(r) { throw r; }, f: F }; } throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); } var o, a = !0, u = !1; return { s: function s() { t = t.call(r); }, n: function n() { var r = t.next(); return a = r.done, r; }, e: function e(r) { u = !0, o = r; }, f: function f() { try { a || null == t.return || t.return(); } finally { if (u) throw o; } } }; }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t &amp;&amp; r.constructor &amp;&amp; (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) &amp;&amp; (a = r.length); for (var e = 0, n = Array(a); e &lt; a; e++) n[e] = r[e]; return n; }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r &amp;&amp; (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r &lt; arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { (0, _defineProperty2.default)(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; } /* eslint-disable lines-around-comment, sort-keys, camelcase */ /*
+ * Copyright (C) 2016  Sean Burke
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License along
+ * with this program; if not, write to the Free Software Foundation, Inc.,
+ * 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+ */
+var _index = 'bookbrainz';
+var _bulkIndexSize = 10000;
+
+// In milliseconds
+var _retryDelay = 10;
+var _maxJitter = 75;
+var _client = null;
+
+// The Express entry owns this client and passes its availability to loaders.
+function getClient() {
+  return _client;
+}
+function sanitizeEntityType(type) {
+  if (!type) {
+    return null;
+  }
+  if (Array.isArray(type)) {
+    return type.map(_snakeCase2.default);
+  }
+  if ((0, _snakeCase2.default)(type) === 'all_entities') {
+    return ['author', 'edition', 'edition_group', 'series', 'work', 'publisher'];
+  }
+  return (0, _snakeCase2.default)(type);
+}
+var commonProperties = ['bbid', 'id', 'name', 'type', 'disambiguation'];
+
+/*
+Index settings and mappings for ElasticSearch. We use a single index for all entity types, and differentiate them by a `type` field on the documents.
+Customizing this is a painful process of trial and error, but you can find some great hints here:
+https://web.archive.org/web/20251015115752/https://developer.ibm.com/articles/elasticsearch-ultimate-guide/
+https://web.archive.org/web/20260303170636/https://oneuptime.com/blog/post/2026-01-25-elasticsearch-mappings/view
+*/
+var indexSettings = {
+  index: _index,
+  settings: {
+    index: {
+      max_ngram_diff: 4,
+      'mapping.ignore_malformed': true
+    },
+    analysis: {
+      /* This filter is used to sanitize identifiers and other 'keyword' field types. Removes non-alphanumeric characters */
+      char_filter: {
+        identifier_cleaner: {
+          type: 'pattern_replace',
+          pattern: '[^a-zA-Z0-9]',
+          replacement: ''
+        }
+      },
+      /*
+      	Filter out/deprioritize stop words for most popular languages.
+      	TODO: check whether we can surface the alias language to make this more precise
+      */
+      filter: {
+        custom_stop_words_filter: {
+          type: 'stop',
+          ignore_case: true,
+          stopwords: ['_english_', '_french_', '_german_', '_spanish_', '_italian_', '_portuguese_', '_russian_', '_arabic_', '_chinese_', '_japanese_', '_norwegian_', '_hindi_']
+        }
+      },
+      /*
+      	Analysers are used for text fields both at indexing and at search time to break up and clean up the text.
+      	We don't use differente analysers for indexing vs. searching.
+      */
+      analyzer: {
+        /*
+        	Customize the built-in standard tokenizer (grammar based tokenization), see https://www.elastic.co/docs/reference/text-analysis/analysis-standard-analyzer
+        	Also deburs accents, lowercases and filters stop words for more languages.
+        	This is the main analyser used for most text fields such as name and disambiguation.
+        */
+        custom_standard: {
+          type: 'custom',
+          tokenizer: 'standard',
+          filter: ['asciifolding', 'lowercase', 'custom_stop_words_filter']
+        },
+        /* Deburs accents, lowercases, filter stop words and uses an n-gram tokenizer to allow parital matches within the words
+        Ref: https://www.elastic.co/docs/reference/text-analysis/analysis-ngram-tokenizer
+        */
+        ngrams_analyzer: {
+          type: 'custom',
+          tokenizer: 'ngram_tokenizer',
+          filter: ['asciifolding', 'lowercase', 'custom_stop_words_filter']
+        },
+        /* Cleans up keyword fields (removes non-alphanumeric tokens) such as identifiers and lowercases it */
+        identifier_analyzer: {
+          type: 'custom',
+          char_filter: ['identifier_cleaner'],
+          tokenizer: 'keyword',
+          filter: ['lowercase']
+        }
+      },
+      normalizer: {
+        /* Used only for keyword type when filtering by entity type, keywords types require a 'normalizer', not an 'analyser' */
+        keyword_normalizer: {
+          type: 'custom',
+          char_filter: ['identifier_cleaner'],
+          filter: ['lowercase']
+        }
+      },
+      /* Allows for partial matches within the text. Values modified by trial and error, can be reviewed  */
+      tokenizer: {
+        ngram_tokenizer: {
+          type: 'ngram',
+          min_gram: 3,
+          max_gram: 6
+        }
+      }
+    }
+  },
+  mappings: {
+    properties: {
+      /*
+      	Main search field for entity names. Analyse with trigrams to allow for typos, and using the built-in search-as-you-type for the autocomplete endpoint.
+      	Use the customized standard analyser first, then also analyse with n-grams for typos/partial matches and autocompletion
+      	Ref: https://www.elastic.co/docs/reference/elasticsearch/mapping-reference/search-as-you-type
+      */
+      aliases: {
+        properties: {
+          name: {
+            type: 'text',
+            analyzer: 'custom_standard',
+            fields: {
+              trigrams: {
+                type: 'text',
+                analyzer: 'ngrams_analyzer'
+              },
+              suggest: {
+                type: 'search_as_you_type'
+              }
+            }
+          }
+        }
+      },
+      /* Search works by author name; author names are attached to the document at indexing time*/
+      authors: {
+        type: 'text',
+        analyzer: 'custom_standard',
+        fields: {
+          trigrams: {
+            type: 'text',
+            analyzer: 'ngrams_analyzer'
+          }
+        }
+      },
+      /* Used only for filtering by entity type; uses a keyword 'type' field on the documents */
+      type: {
+        type: 'keyword',
+        normalizer: 'keyword_normalizer'
+      },
+      /* Disambiguation comments are searchable too, but are ranked much lower */
+      disambiguation: {
+        type: 'text',
+        analyzer: 'custom_standard'
+      },
+      /* Used to search by identifier such as ISBNs */
+      identifiers: {
+        properties: {
+          value: {
+            type: 'text',
+            analyzer: 'identifier_analyzer',
+            fields: {
+              keyword: {
+                type: 'keyword'
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+};
+
+// Helper to normalize indices.exists response across client versions
+function _indexExists(_x) {
+  return _indexExists2.apply(this, arguments);
+} // Helper to add a `type` filter into a dslQuery body, since ES 7+ removed document types
+function _indexExists2() {
+  _indexExists2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee(indexName) {
+    return _regenerator.default.wrap(function (_context) {
+      while (1) switch (_context.prev = _context.next) {
+        case 0:
+          _context.next = 1;
+          return _client.indices.exists({
+            index: indexName
+          });
+        case 1:
+          return _context.abrupt("return", _context.sent);
+        case 2:
+        case "end":
+          return _context.stop();
+      }
+    }, _callee);
+  }));
+  return _indexExists2.apply(this, arguments);
+}
+function _applyTypeFilterToDSL(dslQuery, type) {
+  var sanitizedType = sanitizeEntityType(type);
+  if (!sanitizedType) {
+    return;
+  }
+
+  /*
+  	Filtering by type is done using the 'type' attribute on documents, which is indexed as a keyword (lowercased and dashes removed),
+  	and using a terms query to match the sanitized type(s) against it.
+  	We can filter by multiple entity types in the same query, so we normalize to an array of terms for simplicity
+  */
+  var sanitizedTypes = Array.isArray(sanitizedType) ? sanitizedType : [sanitizedType];
+  var typeFilter = {
+    terms: {
+      type: sanitizedTypes
+    }
+  };
+  var existingQuery = dslQuery.query;
+  var newQuery = {
+    filter: typeFilter,
+    must: existingQuery
+  };
+  dslQuery.query = {
+    bool: newQuery
+  };
+}
+
+/* We don't currently want to index the entire Model in ElasticSearch,
+   which contains a lot of fields we don't use as well as some internal props (_pivot props)
+   This utility function prepares the Model into a minimal object that will be indexed
+*/
+function getDocumentToIndex(entity) {
+  var _entity$related, _entity$related2;
+  var additionalProperties = [];
+  var entityType = entity.get('type');
+  switch (entityType) {
+    case 'Work':
+      additionalProperties.push('authors');
+      break;
+    case 'Edition':
+      additionalProperties.push('authors');
+      break;
+    case 'EditionGroup':
+      additionalProperties.push('authors');
+      break;
+    default:
+      break;
+  }
+  var aliases = (_entity$related = entity.related('aliasSet')) === null || _entity$related === void 0 || (_entity$related = _entity$related.related('aliases')) === null || _entity$related === void 0 ? void 0 : _entity$related.toJSON({
+    ignorePivot: true,
+    visible: 'name'
+  });
+  if (!aliases) {
+    // Some models don't have the same aliasSet structure, i.e. Collection, Editor, Area, …
+    var name = entity.get('name');
+    aliases = {
+      name: name
+    };
+  }
+  var identifiers = (_entity$related2 = entity.related('identifierSet')) === null || _entity$related2 === void 0 || (_entity$related2 = _entity$related2.related('identifiers')) === null || _entity$related2 === void 0 ? void 0 : _entity$related2.toJSON({
+    ignorePivot: true,
+    visible: 'value'
+  });
+  return _objectSpread(_objectSpread({}, entity.toJSON({
+    ignorePivot: true,
+    visible: commonProperties.concat(additionalProperties)
+  })), {}, {
+    aliases: aliases,
+    identifiers: identifiers !== null &amp;&amp; identifiers !== void 0 ? identifiers : null
+  });
+}
+function _fetchEntityModelsForESResults(_x2, _x3) {
+  return _fetchEntityModelsForESResults2.apply(this, arguments);
+} // Returns the results of a search translated to entity objects
+function _fetchEntityModelsForESResults2() {
+  _fetchEntityModelsForESResults2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee4(orm, results) {
+    var Area, Editor, UserCollection, processedResults;
+    return _regenerator.default.wrap(function (_context4) {
+      while (1) switch (_context4.prev = _context4.next) {
+        case 0:
+          Area = orm.Area, Editor = orm.Editor, UserCollection = orm.UserCollection;
+          if (results !== null &amp;&amp; results !== void 0 &amp;&amp; results.hits) {
+            _context4.next = 1;
+            break;
+          }
+          return _context4.abrupt("return", null);
+        case 1:
+          _context4.next = 2;
+          return Promise.all(results.hits.map(/*#__PURE__*/function () {
+            var _ref = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee3(hit) {
+              var entityStub, _areaJSON$areaType, area, areaJSON, areaParents, editor, editorJSON, collection, collectionJSON, Model, entity, entityJSON;
+              return _regenerator.default.wrap(function (_context3) {
+                while (1) switch (_context3.prev = _context3.next) {
+                  case 0:
+                    entityStub = hit._source; // Special cases first
+                    if (!(entityStub.type === 'Area')) {
+                      _context3.next = 3;
+                      break;
+                    }
+                    _context3.next = 1;
+                    return new Area({
+                      gid: entityStub.id
+                    }).fetch({
+                      withRelated: ['areaType']
+                    });
+                  case 1:
+                    area = _context3.sent;
+                    areaJSON = area.toJSON({
+                      omitPivot: true
+                    });
+                    _context3.next = 2;
+                    return area.parents();
+                  case 2:
+                    areaParents = _context3.sent;
+                    areaJSON.defaultAlias = {
+                      name: areaJSON.name
+                    };
+                    areaJSON.type = 'Area';
+                    areaJSON.disambiguation = {
+                      comment: "".concat((_areaJSON$areaType = areaJSON.areaType) === null || _areaJSON$areaType === void 0 ? void 0 : _areaJSON$areaType.name).concat(areaParents !== null &amp;&amp; areaParents !== void 0 &amp;&amp; areaParents.length ? ' - ' : '').concat(areaParents === null || areaParents === void 0 ? void 0 : areaParents.map(function (parent) {
+                        return parent.name;
+                      }).join(', '))
+                    };
+                    return _context3.abrupt("return", areaJSON);
+                  case 3:
+                    if (!(entityStub.type === 'Editor')) {
+                      _context3.next = 5;
+                      break;
+                    }
+                    _context3.next = 4;
+                    return new Editor({
+                      id: entityStub.id
+                    }).fetch();
+                  case 4:
+                    editor = _context3.sent;
+                    editorJSON = editor.toJSON({
+                      omitPivot: true
+                    });
+                    editorJSON.defaultAlias = {
+                      name: editorJSON.name
+                    };
+                    editorJSON.type = 'Editor';
+                    editorJSON.id = entityStub.id;
+                    return _context3.abrupt("return", editorJSON);
+                  case 5:
+                    if (!(entityStub.type === 'Collection')) {
+                      _context3.next = 8;
+                      break;
+                    }
+                    _context3.next = 6;
+                    return new UserCollection({
+                      id: entityStub.id
+                    }).fetch({
+                      require: false
+                    });
+                  case 6:
+                    collection = _context3.sent;
+                    if (collection !== null &amp;&amp; collection !== void 0 &amp;&amp; collection.get('public')) {
+                      _context3.next = 7;
+                      break;
+                    }
+                    return _context3.abrupt("return", null);
+                  case 7:
+                    collectionJSON = collection.toJSON({
+                      omitPivot: true
+                    });
+                    collectionJSON.defaultAlias = {
+                      name: collectionJSON.name
+                    };
+                    collectionJSON.type = 'Collection';
+                    collectionJSON.id = entityStub.id;
+                    return _context3.abrupt("return", collectionJSON);
+                  case 8:
+                    // Regular entity
+                    Model = commonUtils.getEntityModelByType(orm, entityStub.type);
+                    _context3.next = 9;
+                    return new Model({
+                      bbid: entityStub.bbid
+                    }).fetch({
+                      require: false,
+                      withRelated: ['defaultAlias.language', 'disambiguation', 'aliasSet.aliases', 'identifierSet.identifiers', 'relationshipSet.relationships.source', 'relationshipSet.relationships.target', 'relationshipSet.relationships.type', 'annotation']
+                    });
+                  case 9:
+                    entity = _context3.sent;
+                    entityJSON = entity === null || entity === void 0 ? void 0 : entity.toJSON({
+                      omitPivot: true
+                    });
+                    if (!(entityJSON &amp;&amp; entityJSON.relationshipSet)) {
+                      _context3.next = 11;
+                      break;
+                    }
+                    _context3.next = 10;
+                    return Promise.all(entityJSON.relationshipSet.relationships.map(/*#__PURE__*/function () {
+                      var _ref2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee2(rel) {
+                        return _regenerator.default.wrap(function (_context2) {
+                          while (1) switch (_context2.prev = _context2.next) {
+                            case 0:
+                              _context2.next = 1;
+                              return commonUtils.getEntity(orm, rel.source.bbid, rel.source.type);
+                            case 1:
+                              rel.source = _context2.sent;
+                              _context2.next = 2;
+                              return commonUtils.getEntity(orm, rel.target.bbid, rel.target.type);
+                            case 2:
+                              rel.target = _context2.sent;
+                              return _context2.abrupt("return", rel);
+                            case 3:
+                            case "end":
+                              return _context2.stop();
+                          }
+                        }, _callee2);
+                      }));
+                      return function (_x16) {
+                        return _ref2.apply(this, arguments);
+                      };
+                    }()));
+                  case 10:
+                    entityJSON.relationshipSet.relationships = _context3.sent;
+                  case 11:
+                    if (entityStub.authors) {
+                      entityJSON.authors = entityStub.authors;
+                    }
+                    return _context3.abrupt("return", entityJSON);
+                  case 12:
+                  case "end":
+                    return _context3.stop();
+                }
+              }, _callee3);
+            }));
+            return function (_x15) {
+              return _ref.apply(this, arguments);
+            };
+          }())).catch(function (err) {
+            return _log.default.error(err);
+          });
+        case 2:
+          processedResults = _context4.sent;
+          return _context4.abrupt("return", processedResults === null || processedResults === void 0 ? void 0 : processedResults.filter(Boolean));
+        case 3:
+        case "end":
+          return _context4.stop();
+      }
+    }, _callee4);
+  }));
+  return _fetchEntityModelsForESResults2.apply(this, arguments);
+}
+function _searchForEntities(_x4, _x5) {
+  return _searchForEntities2.apply(this, arguments);
+}
+function _searchForEntities2() {
+  _searchForEntities2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee5(orm, dslQuery) {
+    var searchResponse, hits, results, total, _hits$total$value, _hits$total, _t;
+    return _regenerator.default.wrap(function (_context5) {
+      while (1) switch (_context5.prev = _context5.next) {
+        case 0:
+          _context5.prev = 0;
+          _context5.next = 1;
+          return _client.search(dslQuery);
+        case 1:
+          searchResponse = _context5.sent;
+          hits = searchResponse.hits;
+          _context5.next = 2;
+          return _fetchEntityModelsForESResults(orm, hits);
+        case 2:
+          results = _context5.sent;
+          if (typeof hits.total === 'number') {
+            total = hits.total;
+          } else {
+            total = (_hits$total$value = (_hits$total = hits.total) === null || _hits$total === void 0 ? void 0 : _hits$total.value) !== null &amp;&amp; _hits$total$value !== void 0 ? _hits$total$value : 0;
+          }
+          return _context5.abrupt("return", {
+            results: results,
+            total: total || 0
+          });
+        case 3:
+          _context5.prev = 3;
+          _t = _context5["catch"](0);
+          _log.default.error(_t);
+          return _context5.abrupt("return", {
+            results: [],
+            total: 0
+          });
+        case 4:
+        case "end":
+          return _context5.stop();
+      }
+    }, _callee5, null, [[0, 3]]);
+  }));
+  return _searchForEntities2.apply(this, arguments);
+}
+function _bulkIndexEntities(_x6) {
+  return _bulkIndexEntities2.apply(this, arguments);
+}
+function _bulkIndexEntities2() {
+  _bulkIndexEntities2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee6(entities) {
+    var entitiesToIndex, operationSucceeded, _loop;
+    return _regenerator.default.wrap(function (_context7) {
+      while (1) switch (_context7.prev = _context7.next) {
+        case 0:
+          if (entities.length) {
+            _context7.next = 1;
+            break;
+          }
+          return _context7.abrupt("return");
+        case 1:
+          // Proxy the list of entities to index in case we need to retry
+          entitiesToIndex = entities;
+          operationSucceeded = false;
+          _loop = /*#__PURE__*/_regenerator.default.mark(function _loop() {
+            var bulkOperations, bulkResponse, jitter, _t2;
+            return _regenerator.default.wrap(function (_context6) {
+              while (1) switch (_context6.prev = _context6.next) {
+                case 0:
+                  bulkOperations = entitiesToIndex.reduce(function (accumulator, entity) {
+                    var _entity$bbid2;
+                    accumulator.push({
+                      index: {
+                        _id: (_entity$bbid2 = entity.bbid) !== null &amp;&amp; _entity$bbid2 !== void 0 ? _entity$bbid2 : entity.id,
+                        _index: _index
+                      }
+                    });
+                    accumulator.push(entity);
+                    return accumulator;
+                  }, []);
+                  operationSucceeded = true;
+                  _context6.prev = 1;
+                  _context6.next = 2;
+                  return _client.bulk({
+                    body: bulkOperations
+                  }).catch(function (error) {
+                    _log.default.error('error bulk indexing entities for search:', error);
+                  });
+                case 2:
+                  bulkResponse = _context6.sent;
+                  if (bulkResponse) {
+                    _context6.next = 3;
+                    break;
+                  }
+                  throw new Error('No response from bulk indexing operation');
+                case 3:
+                  if (!((bulkResponse === null || bulkResponse === void 0 ? void 0 : bulkResponse.errors) === true)) {
+                    _context6.next = 4;
+                    break;
+                  }
+                  entitiesToIndex = bulkResponse.items.reduce(function (accumulator, item) {
+                    // We currently only handle queue overrun
+                    if (item.index.status === _httpStatus.default.TOO_MANY_REQUESTS) {
+                      var failedEntity = entities.find(function (element) {
+                        var _element$bbid;
+                        return ((_element$bbid = element.bbid) !== null &amp;&amp; _element$bbid !== void 0 ? _element$bbid : element.id) === item.index._id;
+                      });
+                      accumulator.push(failedEntity);
+                    }
+                    return accumulator;
+                  }, []);
+                  if (!entitiesToIndex.length) {
+                    _context6.next = 4;
+                    break;
+                  }
+                  operationSucceeded = false;
+                  jitter = Math.random() * _maxJitter; // eslint-disable-next-line no-await-in-loop
+                  _context6.next = 4;
+                  return new Promise(function (resolve) {
+                    return setTimeout(resolve, _retryDelay + jitter);
+                  });
+                case 4:
+                  _context6.next = 6;
+                  break;
+                case 5:
+                  _context6.prev = 5;
+                  _t2 = _context6["catch"](1);
+                  _log.default.error('error bulk indexing entities for search:', _t2);
+                  operationSucceeded = false;
+                case 6:
+                case "end":
+                  return _context6.stop();
+              }
+            }, _loop, null, [[1, 5]]);
+          });
+        case 2:
+          if (operationSucceeded) {
+            _context7.next = 4;
+            break;
+          }
+          return _context7.delegateYield(_loop(), "t0", 3);
+        case 3:
+          _context7.next = 2;
+          break;
+        case 4:
+        case "end":
+          return _context7.stop();
+      }
+    }, _callee6);
+  }));
+  return _bulkIndexEntities2.apply(this, arguments);
+}
+function _processEntityListForBulk(_x7) {
+  return _processEntityListForBulk2.apply(this, arguments);
+} // eslint-disable-next-line consistent-return
+function _processEntityListForBulk2() {
+  _processEntityListForBulk2 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee7(entityList) {
+    var indexOperations, bulkQueue, _iterator, _step, entity;
+    return _regenerator.default.wrap(function (_context8) {
+      while (1) switch (_context8.prev = _context8.next) {
+        case 0:
+          indexOperations = [];
+          bulkQueue = [];
+          _iterator = _createForOfIteratorHelper(entityList);
+          try {
+            for (_iterator.s(); !(_step = _iterator.n()).done;) {
+              entity = _step.value;
+              bulkQueue.push(entity);
+              if (bulkQueue.length >= _bulkIndexSize) {
+                indexOperations.push(_bulkIndexEntities(bulkQueue));
+                bulkQueue = [];
+              }
+            }
+          } catch (err) {
+            _iterator.e(err);
+          } finally {
+            _iterator.f();
+          }
+          indexOperations.push(_bulkIndexEntities(bulkQueue));
+          _context8.next = 1;
+          return Promise.all(indexOperations);
+        case 1:
+        case "end":
+          return _context8.stop();
+      }
+    }, _callee7);
+  }));
+  return _processEntityListForBulk2.apply(this, arguments);
+}
+function indexEntity(entity) {
+  var document = getDocumentToIndex(entity);
+  if (entity) {
+    return _client.index({
+      body: document,
+      id: entity.get('bbid') || entity.get('id'),
+      index: _index
+      // Document `type` is stored inside the document itself; no ES mapping types in 7+
+    }).catch(function (error) {
+      _log.default.error('error indexing entity for search:', error);
+    });
+  }
+}
+function deleteEntity(entity) {
+  var _entity$bbid;
+  return _client.delete({
+    id: (_entity$bbid = entity.bbid) !== null &amp;&amp; _entity$bbid !== void 0 ? _entity$bbid : entity.id,
+    index: _index
+    // No document types in ES 7+
+  }).catch(function (error) {
+    _log.default.error('error deleting entity from index:', error);
+  });
+}
+function refreshIndex() {
+  return _client.indices.refresh({
+    index: _index
+  }).catch(function (error) {
+    _log.default.error('Error refreshing search index:', error);
+  });
+}
+function generateIndex(_x8) {
+  return _generateIndex.apply(this, arguments);
+}
+function _generateIndex() {
+  _generateIndex = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee9(orm) {
+    var entityType,
+      recreateIndex,
+      Area,
+      Author,
+      Edition,
+      EditionGroup,
+      Editor,
+      Publisher,
+      Series,
+      UserCollection,
+      Work,
+      allEntities,
+      mainIndexExists,
+      shouldRecreateIndex,
+      entityBehaviors,
+      baseRelations,
+      entityLists,
+      _entityLists$find,
+      editionCollection,
+      _entityLists$find2,
+      _editionCollection,
+      _entityLists$find3,
+      _entityLists$find4,
+      authorCollection,
+      workCollection,
+      listIndexes,
+      areaCollection,
+      areas,
+      processedAreas,
+      editorCollection,
+      editors,
+      processedEditors,
+      userCollections,
+      userCollectionsJSON,
+      processedCollections,
+      _args1 = arguments;
+    return _regenerator.default.wrap(function (_context1) {
+      while (1) switch (_context1.prev = _context1.next) {
+        case 0:
+          entityType = _args1.length > 1 &amp;&amp; _args1[1] !== undefined ? _args1[1] : 'allEntities';
+          recreateIndex = _args1.length > 2 &amp;&amp; _args1[2] !== undefined ? _args1[2] : false;
+          Area = orm.Area, Author = orm.Author, Edition = orm.Edition, EditionGroup = orm.EditionGroup, Editor = orm.Editor, Publisher = orm.Publisher, Series = orm.Series, UserCollection = orm.UserCollection, Work = orm.Work;
+          allEntities = entityType === 'allEntities';
+          _context1.next = 1;
+          return _indexExists(_index);
+        case 1:
+          mainIndexExists = _context1.sent;
+          shouldRecreateIndex = !mainIndexExists || recreateIndex || allEntities;
+          if (!shouldRecreateIndex) {
+            _context1.next = 3;
+            break;
+          }
+          if (!mainIndexExists) {
+            _context1.next = 2;
+            break;
+          }
+          _log.default.notice('Deleting search index');
+          _context1.next = 2;
+          return _client.indices.delete({
+            index: _index
+          });
+        case 2:
+          _log.default.notice('Creating new search index');
+          _context1.next = 3;
+          return _client.indices.create(indexSettings);
+        case 3:
+          _log.default.notice("Starting indexing of ".concat(entityType));
+          entityBehaviors = [];
+          baseRelations = ['annotation', 'defaultAlias', 'aliasSet.aliases', 'identifierSet.identifiers'];
+          if (allEntities || entityType === 'Author' || entityType === 'Work' || entityType === 'Edition' || entityType === 'EditionGroup') {
+            entityBehaviors.push({
+              model: Author,
+              relations: ['gender', 'beginArea', 'endArea'],
+              type: 'Author'
+            });
+          }
+          if (allEntities || entityType === 'Edition') {
+            entityBehaviors.push({
+              model: Edition,
+              relations: ['editionGroup', 'editionFormat', 'editionStatus', 'authorCredit.names'],
+              type: 'Edition'
+            });
+          }
+          if (allEntities || entityType === 'EditionGroup') {
+            entityBehaviors.push({
+              model: EditionGroup,
+              relations: ['authorCredit.names'],
+              type: 'EditionGroup'
+            });
+          }
+          if (allEntities || entityType === 'Publisher') {
+            entityBehaviors.push({
+              model: Publisher,
+              relations: ['area'],
+              type: 'Publisher'
+            });
+          }
+          if (allEntities || entityType === 'Series') {
+            entityBehaviors.push({
+              model: Series,
+              relations: ['seriesOrderingType'],
+              type: 'Series'
+            });
+          }
+          if (allEntities || entityType === 'Work') {
+            _log.default.info('Also indexing Author entities');
+            entityBehaviors.push({
+              model: Work,
+              relations: ['relationshipSet.relationships.type'],
+              type: 'Work'
+            });
+          }
+          // Update the indexed entries for each entity type
+          _context1.next = 4;
+          return Promise.all(entityBehaviors.map(/*#__PURE__*/function () {
+            var _ref3 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee8(behavior) {
+              var totalCount, maxChunk, collectionsPromises, _loop2, i, collections, allModels;
+              return _regenerator.default.wrap(function (_context0) {
+                while (1) switch (_context0.prev = _context0.next) {
+                  case 0:
+                    _log.default.info("Fetching ".concat(behavior.type, " models from the database"));
+                    _context0.next = 1;
+                    return behavior.model.query(function (qb) {
+                      qb.where('master', true);
+                      qb.whereNotNull('data_id');
+                    }).count();
+                  case 1:
+                    totalCount = _context0.sent;
+                    _log.default.info("".concat(totalCount, " ").concat(behavior.type, " models in total"));
+                    maxChunk = 50000;
+                    collectionsPromises = []; // Fetch by chunks of 50.000 entities
+                    _loop2 = /*#__PURE__*/_regenerator.default.mark(function _loop2(i) {
+                      var collection;
+                      return _regenerator.default.wrap(function (_context9) {
+                        while (1) switch (_context9.prev = _context9.next) {
+                          case 0:
+                            collection = behavior.model.forge().query(function (qb) {
+                              qb.where('master', true);
+                              qb.whereNotNull('data_id');
+                              qb.limit(maxChunk);
+                              qb.offset(i);
+                              _log.default.info("Fetching ".concat(maxChunk, " ").concat(behavior.type, " models with offset ").concat(i));
+                            }).fetchAll({
+                              withRelated: baseRelations.concat(behavior.relations)
+                            }).catch(function (err) {
+                              _log.default.error(err);
+                              throw err;
+                            });
+                            collectionsPromises.push(collection);
+                          case 1:
+                          case "end":
+                            return _context9.stop();
+                        }
+                      }, _loop2);
+                    });
+                    i = 0;
+                  case 2:
+                    if (!(i &lt; totalCount)) {
+                      _context0.next = 4;
+                      break;
+                    }
+                    return _context0.delegateYield(_loop2(i), "t0", 3);
+                  case 3:
+                    i += maxChunk;
+                    _context0.next = 2;
+                    break;
+                  case 4:
+                    _context0.next = 5;
+                    return Promise.all(collectionsPromises);
+                  case 5:
+                    collections = _context0.sent;
+                    // Put all models back into a single collection
+                    allModels = collections.map(function (col) {
+                      return col.models;
+                    }).flat();
+                    return _context0.abrupt("return", {
+                      collection: behavior.model.collection(allModels),
+                      type: behavior.type
+                    });
+                  case 6:
+                  case "end":
+                    return _context0.stop();
+                }
+              }, _callee8);
+            }));
+            return function (_x17) {
+              return _ref3.apply(this, arguments);
+            };
+          }()));
+        case 4:
+          entityLists = _context1.sent;
+          _log.default.info("Finished fetching entities from database for types ".concat(entityBehaviors.map(function (_ref4) {
+            var type = _ref4.type;
+            return type;
+          }).join(', ')));
+          if (allEntities || entityType === 'Edition') {
+            _log.default.info('Attaching author names to Edition entities');
+            editionCollection = (_entityLists$find = entityLists.find(function (result) {
+              return result.type === 'Edition';
+            })) === null || _entityLists$find === void 0 ? void 0 : _entityLists$find.collection;
+            editionCollection === null || editionCollection === void 0 || editionCollection.forEach(function (editionEntity) {
+              var authorCredit = editionEntity.related('authorCredit');
+              var authorNames = [];
+              if (authorCredit) {
+                var names = authorCredit.related('names');
+                if (names) {
+                  names.forEach(function (nameModel) {
+                    var nameStr = nameModel.get('name');
+                    if (nameStr) {
+                      authorNames.push(nameStr);
+                    }
+                  });
+                }
+              }
+              editionEntity.set('authors', authorNames);
+            });
+          }
+          if (allEntities || entityType === 'EditionGroup') {
+            _log.default.info('Attaching author names to EditionGroup entities');
+            _editionCollection = (_entityLists$find2 = entityLists.find(function (result) {
+              return result.type === 'EditionGroup';
+            })) === null || _entityLists$find2 === void 0 ? void 0 : _entityLists$find2.collection;
+            _editionCollection === null || _editionCollection === void 0 || _editionCollection.forEach(function (editionEntity) {
+              var authorCredit = editionEntity.related('authorCredit');
+              var authorNames = [];
+              if (authorCredit) {
+                var names = authorCredit.related('names');
+                if (names) {
+                  names.forEach(function (nameModel) {
+                    var nameStr = nameModel.get('name');
+                    if (nameStr) {
+                      authorNames.push(nameStr);
+                    }
+                  });
+                }
+              }
+              editionEntity.set('authors', authorNames);
+            });
+          }
+          if (allEntities || entityType === 'Work') {
+            _log.default.info('Attaching author names to Work entities');
+            authorCollection = (_entityLists$find3 = entityLists.find(function (result) {
+              return result.type === 'Author';
+            })) === null || _entityLists$find3 === void 0 ? void 0 : _entityLists$find3.collection;
+            workCollection = (_entityLists$find4 = entityLists.find(function (result) {
+              return result.type === 'Work';
+            })) === null || _entityLists$find4 === void 0 ? void 0 : _entityLists$find4.collection;
+            workCollection === null || workCollection === void 0 || workCollection.forEach(function (workEntity) {
+              var relationshipSet = workEntity.related('relationshipSet');
+              if (relationshipSet) {
+                var _relationshipSet$rela;
+                var authorWroteWorkRels = (_relationshipSet$rela = relationshipSet.related('relationships')) === null || _relationshipSet$rela === void 0 ? void 0 : _relationshipSet$rela.filter(function (relationshipModel) {
+                  return relationshipModel.get('typeId') === 8;
+                });
+                var authorNames = [];
+                authorWroteWorkRels.forEach(function (relationshipModel) {
+                  var _source$related;
+                  // Search for the Author in the already fetched BookshelfJS Collection
+                  var sourceBBID = relationshipModel.get('sourceBbid');
+                  var source = authorCollection.get(sourceBBID);
+                  var name = source === null || source === void 0 || (_source$related = source.related('defaultAlias')) === null || _source$related === void 0 ? void 0 : _source$related.get('name');
+                  if (name) {
+                    authorNames.push(name);
+                  }
+                });
+                workEntity.set('authors', authorNames);
+              }
+            });
+          }
+          listIndexes = []; // Index all the entities
+          entityLists.forEach(function (entityList) {
+            var listArray = entityList.collection.map(getDocumentToIndex);
+            listIndexes.push(_processEntityListForBulk(listArray));
+          });
+          if (!listIndexes.length) {
+            _context1.next = 6;
+            break;
+          }
+          _log.default.info("Indexing documents for entity type ".concat(entityType));
+          _context1.next = 5;
+          return Promise.all(listIndexes);
+        case 5:
+          _log.default.info("Finished indexing entity documents for entity type ".concat(entityType));
+        case 6:
+          if (!(allEntities || entityType === 'Area')) {
+            _context1.next = 9;
+            break;
+          }
+          _log.default.info('Indexing Areas');
+          _context1.next = 7;
+          return new Area().fetchAll();
+        case 7:
+          areaCollection = _context1.sent;
+          areas = areaCollection.toJSON({
+            omitPivot: true
+          });
+          /** To index names, we use aliases.name and type, which Areas don't have.
+           * We massage the area to return a similar format as BB entities
+           */
+          processedAreas = areas.map(function (area) {
+            return {
+              aliases: [{
+                name: area.name
+              }],
+              id: area.gid,
+              type: 'Area'
+            };
+          });
+          _context1.next = 8;
+          return _processEntityListForBulk(processedAreas);
+        case 8:
+          _log.default.info('Finished indexing Areas');
+        case 9:
+          if (!(allEntities || entityType === 'Editor')) {
+            _context1.next = 12;
+            break;
+          }
+          _log.default.info('Indexing Editors');
+          _context1.next = 10;
+          return new Editor()
+          // no bots
+          .where('type_id', 1).fetchAll();
+        case 10:
+          editorCollection = _context1.sent;
+          editors = editorCollection.toJSON({
+            omitPivot: true
+          });
+          /** To index names, we use aliases.name and type, which Editors don't have.
+           * We massage the editor to return a similar format as BB entities
+           */
+          processedEditors = editors.map(function (editor) {
+            return {
+              aliases: [{
+                name: editor.name
+              }],
+              id: editor.id,
+              type: 'Editor'
+            };
+          });
+          _context1.next = 11;
+          return _processEntityListForBulk(processedEditors);
+        case 11:
+          _log.default.info('Finished indexing Editors');
+        case 12:
+          if (!(allEntities || entityType === 'Collection')) {
+            _context1.next = 15;
+            break;
+          }
+          _log.default.info('Indexing Collections');
+          _context1.next = 13;
+          return new UserCollection().where({
+            public: true
+          }).fetchAll();
+        case 13:
+          userCollections = _context1.sent;
+          userCollectionsJSON = userCollections.toJSON({
+            omitPivot: true
+          });
+          /** To index names, we use aliases.name and type, which UserCollections don't have.
+           * We massage the editor to return a similar format as BB entities
+           */
+          processedCollections = userCollectionsJSON.map(function (collection) {
+            return {
+              aliases: [{
+                name: collection.name
+              }],
+              id: collection.id,
+              type: 'Collection'
+            };
+          });
+          _context1.next = 14;
+          return _processEntityListForBulk(processedCollections);
+        case 14:
+          _log.default.info('Finished indexing Collections');
+        case 15:
+          _log.default.info('Refreshing search index');
+          _context1.next = 16;
+          return refreshIndex();
+        case 16:
+          _log.default.notice('Search indexing finished succesfully');
+        case 17:
+        case "end":
+          return _context1.stop();
+      }
+    }, _callee9);
+  }));
+  return _generateIndex.apply(this, arguments);
+}
+function checkIfExists(_x9, _x0, _x1) {
+  return _checkIfExists.apply(this, arguments);
+}
+function _checkIfExists() {
+  _checkIfExists = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee1(orm, name, type) {
+    var bookshelf, formattedType, bbids, baseRelations, processedResults;
+    return _regenerator.default.wrap(function (_context11) {
+      while (1) switch (_context11.prev = _context11.next) {
+        case 0:
+          bookshelf = orm.bookshelf;
+          formattedType = (0, _upperFirst2.default)((0, _camelCase2.default)(type));
+          _context11.next = 1;
+          return new Promise(function (resolve, reject) {
+            bookshelf.transaction(/*#__PURE__*/function () {
+              var _ref5 = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee0(transacting) {
+                var result, _t3;
+                return _regenerator.default.wrap(function (_context10) {
+                  while (1) switch (_context10.prev = _context10.next) {
+                    case 0:
+                      _context10.prev = 0;
+                      _context10.next = 1;
+                      return orm.func.alias.getBBIDsWithMatchingAlias(transacting, formattedType, name);
+                    case 1:
+                      result = _context10.sent;
+                      resolve(result);
+                      _context10.next = 3;
+                      break;
+                    case 2:
+                      _context10.prev = 2;
+                      _t3 = _context10["catch"](0);
+                      reject(_t3);
+                    case 3:
+                    case "end":
+                      return _context10.stop();
+                  }
+                }, _callee0, null, [[0, 2]]);
+              }));
+              return function (_x18) {
+                return _ref5.apply(this, arguments);
+              };
+            }());
+          });
+        case 1:
+          bbids = _context11.sent;
+          // Follow-up: Fetch all entities in a single transaction from the postgres server
+          baseRelations = ['aliasSet.aliases.language', 'defaultAlias', 'disambiguation', 'identifierSet.identifiers.type', 'relationshipSet.relationships.type', 'revision.revision'];
+          _context11.next = 2;
+          return Promise.all(bbids.map(function (bbid) {
+            return orm.func.entity.getEntity(orm, formattedType, bbid, baseRelations);
+          }));
+        case 2:
+          processedResults = _context11.sent;
+          return _context11.abrupt("return", processedResults);
+        case 3:
+        case "end":
+          return _context11.stop();
+      }
+    }, _callee1);
+  }));
+  return _checkIfExists.apply(this, arguments);
+}
+function autocomplete(_x10, _x11, _x12) {
+  return _autocomplete.apply(this, arguments);
+}
+function _autocomplete() {
+  _autocomplete = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee10(orm, query, type) {
+    var size,
+      queryBody,
+      dslQuery,
+      searchResponse,
+      _args12 = arguments;
+    return _regenerator.default.wrap(function (_context12) {
+      while (1) switch (_context12.prev = _context12.next) {
+        case 0:
+          size = _args12.length > 3 &amp;&amp; _args12[3] !== undefined ? _args12[3] : 42;
+          if (commonUtils.isValidBBID(query)) {
+            queryBody = {
+              ids: {
+                /*  Find by BBID directly instead of performing a text search */
+                values: [query]
+              }
+            };
+          } else {
+            queryBody = {
+              multi_match: {
+                query: query.toLowerCase(),
+                type: 'bool_prefix',
+                /* Uses the built-in search_as_you_type mapping
+                 https://www.elastic.co/docs/reference/elasticsearch/mapping-reference/search-as-you-type*/
+                fields: ['aliases.name.suggest', 'aliases.name.suggest._2gram', 'aliases.name.suggest._3gram']
+              }
+            };
+          }
+          dslQuery = {
+            size: size,
+            query: queryBody,
+            index: _index
+          };
+          _applyTypeFilterToDSL(dslQuery, type);
+          _context12.next = 1;
+          return _searchForEntities(orm, dslQuery);
+        case 1:
+          searchResponse = _context12.sent;
+          return _context12.abrupt("return", searchResponse.results);
+        case 2:
+        case "end":
+          return _context12.stop();
+      }
+    }, _callee10);
+  }));
+  return _autocomplete.apply(this, arguments);
+}
+function searchByName(orm, name, type) {
+  var size = arguments.length > 3 &amp;&amp; arguments[3] !== undefined ? arguments[3] : 20;
+  var from = arguments.length > 4 &amp;&amp; arguments[4] !== undefined ? arguments[4] : 0;
+  var sanitizedEntityType = sanitizeEntityType(type);
+  var queryBody;
+  var query = name.toLowerCase();
+  if (commonUtils.isValidBBID(name)) {
+    queryBody = {
+      ids: {
+        values: [query]
+      }
+    };
+  } else {
+    queryBody = {
+      bool: {
+        should: [{
+          /* We match both the name and the disambguation text but rank the latter much much lower.
+          Values chosen semi-randomly by trial and error, can be tweaked if needed */
+          multi_match: {
+            query: query,
+            fields: ['aliases.name^15', 'disambiguation'],
+            type: 'best_fields'
+          }
+        }, {
+          /* Alternatively, do partial matches within text fields, rank higher than disambiguation but lower than name
+          Reauires a minimum threshold of 75% of the terms to be matched to remove too laxe matches*/
+          multi_match: {
+            query: query,
+            fields: ['aliases.name.trigrams^2'],
+            type: 'most_fields',
+            minimum_should_match: '75%'
+          }
+        }, {
+          /*  Finally, allow searching by identifier (for example ISBN), with a very high boost since hits should be exact matches of identifiers */
+          term: {
+            'identifiers.value': {
+              value: query.replace(/[^a-zA-Z0-9]/g, ''),
+              boost: 30
+            }
+          }
+        }]
+      }
+    };
+    var isWorkTypeOnly = sanitizedEntityType === 'work';
+    var containsWorkType = Array.isArray(sanitizedEntityType) &amp;&amp; sanitizedEntityType.includes('work');
+    if (isWorkTypeOnly || containsWorkType) {
+      /*
+      	If this is a work search or for all entities, also search by author name.
+      	If it's a work-only search, give matches more boost since they are more likely to be relevant (search for work by author name).
+      	Otherwise use a regular boost value as it is less relevant.
+      	*/
+      var authorBoost = isWorkTypeOnly ? 5 : 1;
+      queryBody.bool.should[0].multi_match.fields.push("authors^".concat(authorBoost));
+      queryBody.bool.should[1].multi_match.fields.push("authors.trigrams^".concat(authorBoost));
+    }
+  }
+  var dslQuery = {
+    from: from,
+    size: size,
+    query: queryBody,
+    index: _index
+  };
+  _applyTypeFilterToDSL(dslQuery, type);
+  return _searchForEntities(orm, dslQuery);
+}
+
+/**
+ * Search init
+ * @description Sets up the search server connection with defaults,
+ * and returns a connection status boolean
+ * @param {ORM} orm the BookBrainz ORM
+ * @param {ClientOptions} [options] Optional (but recommended) connection settings, will provide defaults if missing
+ * @returns {Promise&lt;boolean>} A Promise which resolves to the connection status boolean
+ */
+function init(_x13, _x14) {
+  return _init.apply(this, arguments);
+}
+function _init() {
+  _init = (0, _asyncToGenerator2.default)(/*#__PURE__*/_regenerator.default.mark(function _callee11(orm, options) {
+    var defaultOptions, mainIndexExists, _t4;
+    return _regenerator.default.wrap(function (_context13) {
+      while (1) switch (_context13.prev = _context13.next) {
+        case 0:
+          if (!(0, _isString2.default)(options.node)) {
+            defaultOptions = {
+              node: 'http://localhost:9200',
+              requestTimeout: 60000
+            };
+            _log.default.warning('ElasticSearch configuration not provided. Using default settings.');
+            _client = new _elasticsearch.default.Client(defaultOptions);
+          } else {
+            _client = new _elasticsearch.default.Client(options);
+          }
+          _context13.prev = 1;
+          _context13.next = 2;
+          return _client.ping();
+        case 2:
+          _context13.next = 4;
+          break;
+        case 3:
+          _context13.prev = 3;
+          _t4 = _context13["catch"](1);
+          _log.default.warning('Could not connect to ElasticSearch:', _t4.toString());
+          return _context13.abrupt("return", false);
+        case 4:
+          _context13.next = 5;
+          return _indexExists(_index);
+        case 5:
+          mainIndexExists = _context13.sent;
+          if (!mainIndexExists) {
+            // Automatically index on app startup if we haven't already, but don't block app setup
+            generateIndex(orm).catch(_log.default.error);
+          } else {
+            _log.default.notice('Search index already exists, skipping generation');
+          }
+          return _context13.abrupt("return", true);
+        case 6:
+        case "end":
+          return _context13.stop();
+      }
+    }, _callee11, null, [[1, 3]]);
+  }));
+  return _init.apply(this, arguments);
+}
+//# sourceMappingURL=search.js.map</code></pre>
+        </article>
+    </section>
+
+
+
+
+</div>
+
+<br class="clear">
+
+<footer>
+    Generated by <a href="https://github.com/jsdoc3/jsdoc">JSDoc 3.6.7</a> on Thu Nov 26 2026 11:08:27 GMT+0000 (Coordinated Universal Time) using the Minami theme.
+</footer>
+
+<script>prettyPrint();</script>
+<script src="scripts/linenumber.js"></script>
+</body>
+</html>
